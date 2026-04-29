@@ -1,4 +1,4 @@
-name: openwrt-24.10-gcc15
+name: openwrt-25.12-gcc15
 
 on: workflow_dispatch
 
@@ -19,7 +19,7 @@ jobs:
           #- redmi_ax6000
         tag:
           - type: dev
-            version: openwrt-24.10
+            version: openwrt-25.12
         libc:
           - musl
         tools:
